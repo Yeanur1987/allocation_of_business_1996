@@ -18,3 +18,5 @@
 # Environment and credentials
 .Renviron
 .env
+
+**/*.quarto_ipynb
