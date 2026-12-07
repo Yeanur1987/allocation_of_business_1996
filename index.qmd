@@ -1,0 +1,48 @@
+---
+title: "Cover Page"
+toc: false
+number-sections: false
+---
+
+::::::: cover-page
+::: cover-title
+ALLOCATION OF BUSINESS AMONG THE\
+DIFFERENT MINISTRIES AND DIVISIONS
+:::
+
+::: cover-subtitle
+(Schedule I of the Rules of Business, 1996)
+:::
+
+::: cover-edition
+(Revised up to September 2026)
+:::
+
+::: cover-publisher
+CABINET DIVISION\
+GOVERNMENT OF THE PEOPLE’S REPUBLIC OF BANGLADESH
+:::
+:::::::
+
+::: page-break
+:::
+
+::::::: cover-page
+::: cover-title
+ALLOCATION OF BUSINESS AMONG\
+THE DIFFERENT MINISTRIES AND DIVISIONS
+:::
+
+::: cover-subtitle
+(Schedule I of the Rules of Business, 1996)
+:::
+
+::: cover-edition
+(Revised up to September 2026)
+:::
+
+::: cover-publisher
+CABINET DIVISION\
+GOVERNMENT OF THE PEOPLE’S REPUBLIC OF BANGLADESH
+:::
+:::::::

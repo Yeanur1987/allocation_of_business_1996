@@ -1,0 +1,241 @@
+---
+title: "¹[33.] MINISTRY OF POSTS, TELECOMMUNICATIONS AND INFORMATION TECHNOLOGY"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 76 -->
+
+## A. POST AND TELECOMMUNICATION DIVISION
+
+::: legal-clause
+<sup>2</sup>\[1. Formulation, implementation and revision of the Policies relating to Posts and Telecommunications and their applications.
+:::
+
+::: legal-clause
+2\. Postal Facilities and Services.
+:::
+
+::: legal-clause
+3\. Post Office Savings Banks and other approved banking activities.
+:::
+
+::: legal-clause
+4\. Postal Life Insurance.
+:::
+
+::: legal-clause
+5\. Mailing Operations and Courier Services.
+:::
+
+::: legal-clause
+6\. Different Agency Services delivered through Postal Networks.
+:::
+
+::: legal-clause
+7\. Telecommunications services including Telephony, Narrowband and Broadband Internet/Intranet, Data Communications and associated services at home and abroad.
+:::
+
+::: legal-clause
+8\. Telecommunications Industries including Manufacturers, Suppliers and Service Providers.
+:::
+
+::: legal-clause
+9\. Telecommunications related infrastructure development including Network Equipment, Access Networks, National and International Long Distance Data Transmission Networks, Communication Satellites and Satellite Ground Stations.
+:::
+
+::: legal-clause
+10\. Over the Top application services using Telecommunications Networks.
+:::
+
+::: legal-clause
+11\. Telecommunications resources including Radio Frequencies, Telephone Numbering, IP Addresses, Country Code Top Level Domains and Identification Numbers used in Telecommunications/Data Networks.
+:::
+
+::: legal-clause
+12\. Matters relating to Safety and Security of the Telecommunications Networks and elements along with their usages/ applications, Cyber Security.
+:::
+
+::: legal-clause
+13\. Matters relating to investment in the Telecommunications sector.
+:::
+
+::: legal-clause
+14\. Standards, Protocols, Procedures and Codes relating to Telecommunications sector.
+:::
+
+::: legal-clause
+15\. Promote Research and Development (R&D), Human Resource Development and Entrepreneurship Development in the Posts and Telecommunications sector.
+:::
+
+::: legal-clause
+16\. Matters relating to the State Owned Enterprises under this Division.
+:::
+
+::: legal-clause
+17\. Administration of B.C.S (Postal) Cadre.
+:::
+
+::: legal-clause
+18\. Administration of B.C.S (Telecommunication) Cadre.
+:::
+
+::: legal-clause
+19\. Secretariat administration including financial matters and Human Resources Management of this Division.
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. NO. 24 & 25 –Law/2014, Dated 10 February 2014
+
+<sup>2</sup>Amended vide S.R.O. NO. 338 –Law/2018, Dated 19 November 2018
+:::
+
+<!-- Original page 77 begins -->
+
+::: legal-clause
+20\. Administration and control of the following Departments, Subordinate Offices and Organizations under this Division:
+:::
+
+::: sub-clause
+(a) Department of Posts,
+:::
+
+::: sub-clause
+(b) Department of Telecommunications (DoT),
+:::
+
+::: sub-clause
+(c) Bangladesh Telecommunication Regulatory Commission (BTRC),
+:::
+
+::: sub-clause
+(d) Bangladesh Telecommunications Company Limited (BTCL),
+:::
+
+::: sub-clause
+(e) Bangladesh Submarine Cable Company Limited (BSCCL),
+:::
+
+::: sub-clause
+(f) Bangladesh Cable Shilpa Limited (BCSL),
+:::
+
+::: sub-clause
+(g) Telephone Shilpa Sangstha (TSS) Limited,
+:::
+
+::: sub-clause
+(h) Teletalk Bangladesh Limited,
+:::
+
+::: sub-clause
+(i) Bangladesh Communication Satellite Company Limited (BCSCL)
+:::
+
+::: sub-clause
+(j) Mailing Operator and Courier Service Licensing Authority.
+:::
+
+::: legal-clause
+21\. Matters relating to the Licensing and Regulation in the Postal and Telecommunications sector.
+:::
+
+::: legal-clause
+22\. Liaison with International Organizations and matters relating to protocols and agreements with other countries and international bodies, relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+23\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+24\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+25\. Fees and charges in respect of any of the subjects allotted to this Division except fees taken in courts.\]
+:::
+
+<!-- Original page 78 begins -->
+
+## <sup>1</sup>\[B. INFORMATION AND COMMUNICATION TECHNOLOGY DIVISION
+
+::: legal-clause
+1\. Policy matters relating to Information and Communication Technology (ICT) in pursuance of national objectives and plans.
+:::
+
+::: legal-clause
+2\. Matters relating to Digital Bangladesh Task Force and other national entities on ICT.
+:::
+
+::: legal-clause
+3\. Co-ordination with other Ministries/Divisions in areas of ICT.
+:::
+
+::: legal-clause
+4\. Undertaking promotional activities and providing support to ICT surveys, research, design and development wherever necessary in coordination with concerned persons and organisations as well as national and international agencies.
+:::
+
+::: legal-clause
+5\. Commercialisation of ICT services and formulation of guidelines for making those easily accessible to the people, and monitoring of its implementation.
+:::
+
+::: legal-clause
+6\. Undertaking appropriate measures for integrating Bangladesh with the current ICT-related development initiatives in the international arena.
+:::
+
+::: legal-clause
+7\. Secretariat administration and management of assets including financial and human resources, movable and immovable properties as well as Key Point Installations.
+:::
+
+::: legal-clause
+8\. Matters relating to –
+:::
+
+::: sub-clause
+(i) Bangladesh Computer Council;
+:::
+
+::: sub-clause
+(ii) Hi-Tech Park Authority;
+:::
+
+::: sub-clause
+(iii) Office of the Controller of Certifying Authority;
+:::
+
+::: sub-clause
+(iv) Administration and control of subordinate offices and organisations.
+:::
+
+::: legal-clause
+9\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+10\. All laws and rules on the subjects allotted to this Division.
+:::
+
+::: legal-clause
+11\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+12\. Undertaking any other measures needed for the promotion of ICT and making its services available at the door steps of the citizen.
+:::
+
+::: legal-clause
+13\. Any other measures needed for the promotion of ICT and their application to the overall development of the nation.
+:::
+
+::: legal-clause
+14\. Providing assistance to other Ministries/Divisions for the promotion of E-Governance, E-Infrastructure, E-Health, E-Commerce and similar other areas.
+:::
+
+::: legal-clause
+15\. Taking initiatives on bridging the Digital Divide.\]
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. NO. 24 & 25 –Law/2014, Dated 10th February 2014
+:::

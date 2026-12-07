@@ -1,0 +1,83 @@
+---
+title: "39. MINISTRY OF WATER RESOURCES"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 86 -->
+
+::: legal-clause
+1\. Regulation and development of rivers and river valleys.
+:::
+
+::: legal-clause
+2\. General policy and technical assistance in the field of irrigation, flood control, anti-water-logging, drainage and anti-erosions.
+:::
+
+::: legal-clause
+3\. All matters relating to irrigation, flood control, flood control works, causes of floods and damage caused by floods to irrigation projects, embankments, etc.
+:::
+
+::: legal-clause
+4\. Basic, fundamental and applied research on river valley projects and flood control works.
+:::
+
+::: legal-clause
+5\. International cooperation in the field of flood control and development of water resources.
+:::
+
+::: legal-clause
+6\. International commissions and conferences relating to irrigation and flood control.
+:::
+
+::: legal-clause
+7\. Construction and maintenance of canals under W.D.B. project. Construction and maintenance of water control structures for the canals executed under the Canal Digging-programme.
+:::
+
+::: legal-clause
+8\. Soil conservation drainage and water-logging.
+:::
+
+::: legal-clause
+9\. Storage of water and construction of reservoirs, embankment and barrages.
+:::
+
+::: legal-clause
+10\. Land reclamation, estuary control.
+:::
+
+::: legal-clause
+11\. Anti-salinity measures and anti-desertification.
+:::
+
+::: legal-clause
+12\. Hydrological survey and data collection.
+:::
+
+::: legal-clause
+13\. Matters relating to Joint Rivers Commission, Joint Committee, Standing Committee, etc. and Common Border Rivers.
+:::
+
+::: legal-clause
+14\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+15\. Administration and control of subordinate offices and organisations under this Ministry.
+:::
+
+::: legal-clause
+16\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+17\. All laws on subjects to this Ministry.
+:::
+
+::: legal-clause
+18\. Inquiries and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+19\. Fees in respect of any of the subjects allotted to this Ministry except fees taken in courts.
+:::

@@ -1,0 +1,527 @@
+---
+title: "20. MINISTRY OF FINANCE"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 36 -->
+
+## <sup>1</sup>\[A. Finance Division
+
+::: legal-clause
+1\. Formulation of fiscal and monetary policies in consultation with other Divisions, if necessary.
+:::
+
+::: legal-clause
+2\. Review of fiscal and monetary policies.
+:::
+
+::: legal-clause
+3\. Analysis of and research on financial policies, collection of data relating thereto and publication of documents like the Economic Survey, Economic Analysis of the Budget and Resume of Activities of Financial Institutions and autonomous bodies under the Ministry of Finance.
+:::
+
+::: legal-clause
+4\. Finance of the Bangladesh Government and matters relating to audit and accounts.
+:::
+
+::: legal-clause
+5\. Budget and ways and means: appropriations and re-appropriations.
+:::
+
+::: legal-clause
+6\. Scrutiny and approval of the budget of autonomous bodies/corporations in the following manner, namely:
+:::
+
+::: sub-clause
+(i) the budget of autonomous bodies/corporations which show no loss on invested capital shall be approved by the Administrative Ministry and sent to the Finance Division for the purpose of compilation only;
+:::
+
+::: sub-clause
+(ii) the budget of autonomous bodies/corporations which show a deficit shall be scrutinised and approved by Finance Division in consultation with the Administrative Ministry;
+:::
+
+::: sub-clause
+(iii) the budget of autonomous bodies/corporations in which loans/grants are included shall be sent to the Finance Division for its concurrence.
+:::
+
+::: legal-clause
+7\. (a) Scales of pay/fixation of pay/special pay/technical pay/additional pay, etc. and framing rules regarding the same.
+:::
+
+::: sub-clause
+(b) Leave Rules and Orders thereunder.
+:::
+
+::: sub-clause
+(c) Rules regarding pension/gratuity and retirement benefit and orders thereunder.
+:::
+
+::: sub-clause
+(d) T. A. rules and sanction of all allowances and fringe benefits.
+:::
+
+::: sub-clause
+(e) GP Fund Rules.
+:::
+
+::: legal-clause
+8\. Expenditure control.
+:::
+
+::: legal-clause
+9\. Inter-country/Inter-government financial settlement.
+:::
+
+::: legal-clause
+10\. Money supply, currency, coinage and legal tender.
+:::
+
+::: legal-clause
+11\. Import and export of gold and silver.
+:::
+
+::: legal-clause
+12\. Negotiable instruments of all kinds, mint and security printing press.
+:::
+
+::: legal-clause
+13\. Foreign exchange budgeting for cash resources.
+:::
+
+::: legal-clause
+14\. Foreign exchange regulation.
+:::
+
+::: legal-clause
+15\. Exchange rate policy.
+:::
+
+::: legal-clause
+16\. Matter related to IMF.
+:::
+
+::: legal-clause
+17\. Borrowing and floatation of market loans.
+:::
+
+::: legal-clause
+18\. Examination of financial aspect of all development schemes.
+:::
+
+::: legal-clause
+19\. Accounts procedures and rules, treasuries, sub-treasuries.
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. No. 07-Law/2010-CD-4(6)/2009-Rules, Dated 06 January 2010
+:::
+
+<!-- Original page 37 begins -->
+
+::: legal-clause
+20\. Public Accounts Committee.
+:::
+
+::: legal-clause
+21\. Scrutiny of creation of new posts and examination of schemes of new-expenditure.
+:::
+
+::: legal-clause
+22\. Remuneration of Comptroller and Auditor-General.
+:::
+
+::: legal-clause
+23\. Administration of public debt including loans and aids.
+:::
+
+::: legal-clause
+24\. Provident Fund.
+:::
+
+::: legal-clause
+25\. Matters relating to borrowing by public bodies such as Corporations, Municipalities, etc.
+:::
+
+::: legal-clause
+26\. Institutional finance for development of industry, trade, agriculture and housing.
+:::
+
+::: legal-clause
+<sup>1</sup>\[27. Implementation of national unified grades and scales of pay and dealing with matters connected therewith.
+:::
+
+::: legal-clause
+28\. Provision of secretariat service to the Cabinet Committee on implementation of Pay and Services reports and dealing with any other matters connected therewith.
+:::
+
+::: legal-clause
+29\. Provision of secretarial assistance to the working group on Pay and Services.
+:::
+
+::: legal-clause
+30\. Inspection of Government offices and autonomous bodies/corporations:
+:::
+
+::: sub-clause
+(i) to examine if financial discipline and propriety, etc. are observed by them;
+:::
+
+::: sub-clause
+(ii) to examine whether Government funds are properly utilized and appropriate measures taken to avoid wastage of Government properties/resources; and
+:::
+
+::: sub-clause
+(iii) to fix responsibility for irregularities, carelessness, etc. resulting in the loss of Government properties/resources.
+:::
+
+::: legal-clause
+31\. Suggestion of measures for improvement in the organizational set-up and financial procedures for better enforcement of financial discipline and accountability and for attaining better economy.
+:::
+
+::: legal-clause
+32\. Examination of reasons for loss or low profit in the nationalized sectors and suggestions for remedies thereof.
+:::
+
+::: legal-clause
+33\. Administration of B.C.S (Audit and Accounts).
+:::
+
+::: legal-clause
+34\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+35\. Administration and control of subordinate offices and organizations under this Division.
+:::
+
+::: legal-clause
+36\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+37\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+38\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+39\. Fees in respect of any of the subjects allotted to this Division except fees taken in courts.
+:::
+
+::: legal-clause
+<sup>2</sup>\[40.All matters relating to Tax Ombudsman.\]
+:::
+
+::: original-footnotes
+Note: <sup>1</sup> Amended vide S.R.O. No.07-law/2010-CD-4(6)/2009-Rules, Dated 06 January 2010 (Serial No. 34-47 renumbered to 27-40)
+
+<sup>2</sup> Amended vide S.R.O. No. 285-Law/2005-CD-4/1/2002-Rules, Dated 06 October 2005
+:::
+
+<!-- Original page 38 begins -->
+
+## B. Economic Relation Division
+
+::: legal-clause
+1\. Assessment, mobilisation, negotiation and allocation of all multilateral and bilateral economic aid for implementation of development projects under Annual Development Plan and Five Year Plan.
+:::
+
+::: legal-clause
+2\. Examination and scrutiny of proposals for foreign aid (Loans, grants, etc.) received from Ministries/Divisions for allocation and identification of sources thereof.
+:::
+
+::: legal-clause
+3\. Mobilisation, negotiation and allocation of external assistance relating to food and commodity assistance from bilateral and multilateral sources.
+:::
+
+::: legal-clause
+4\. Co-ordination and processing for approval of all technical assistance programmes including assessment of requirement of negotiation with bilateral donors and multilateral agencies.
+:::
+
+::: legal-clause
+5\. Policies and co-ordination of matters relating to employment of Bangladeshi nationals as experts and consultants in aided projects.
+:::
+
+::: legal-clause
+6\. Policies and procedures for appointment of expatriate consultants and technical assistance experts.
+:::
+
+::: legal-clause
+7\. Guidelines and procedures for tendering involving funds provided under external aid.
+:::
+
+::: legal-clause
+8\. Co-ordination, review and monitoring of the utilization of foreign aid.
+:::
+
+::: legal-clause
+9\. Foreign debt management including debt profiling and budgeting, debt servicing and maintenance of accounts thereof.
+:::
+
+::: legal-clause
+10\. Matters relating to annual meeting of Bangladesh Aid Group including preparations therefore and follow up action.
+:::
+
+::: legal-clause
+11\. Foreign exchange budgeting (other than cash foreign exchange budgeting) in respect of development imports including bridge financing for project/commodity aid.
+:::
+
+::: legal-clause
+12\. External economic relations with international development agencies like —
+:::
+
+::: sub-clause
+(a) World Bank/IDA and IFC.
+:::
+
+::: sub-clause
+(b) Asian Development Bank (ADB).
+:::
+
+::: sub-clause
+(c) United Nations Development Programme (UNDP).
+:::
+
+::: sub-clause
+(d) Other United Nations Agencies like UNICEF, UNCDF, ESCAP, ECOSOC, WHO, FAO, IFAD, ILO, UNEPA, UNIDO, UNV.
+:::
+
+::: sub-clause
+(e) Islamic Development Bank (IDB).
+:::
+
+::: sub-clause
+(f) Commonwealth matters in respect of —
+:::
+
+::: sub-sub-clause
+(i) Finance Ministers’ Conference.
+:::
+
+::: sub-sub-clause
+(ii) Commonwealth Fund for Technical Co-operation (CFTC).
+:::
+
+::: sub-clause
+(g) OPEC fund for International Development.
+:::
+
+::: sub-clause
+(h) Colombo Plan.
+:::
+
+<!-- Original page 39 begins -->
+
+::: legal-clause
+13\. External aid policy matters relating to Non-Government Organisations (NGOs) including foreign voluntary agencies.
+:::
+
+::: legal-clause
+14\. All international agreements involving financial economic and technical co-operation: Joint Commission/Joint Economic Commission, Joint Economic Committee, Economic and Technical Co-operation Agreements, etc., dealing predominantly with economic and financial issues.
+:::
+
+::: legal-clause
+15\. Liaison with Resident Missions of Multilateral Agencies and bilateral donor countries.
+:::
+
+::: legal-clause
+16\. Administration of Economic Wing of Bangladesh Missions abroad and appointment of officers and staff thereof.
+:::
+
+::: legal-clause
+17\. External Economic Policy: matters relating to economic and technical co-operation between developing countries and between developed and developing countries, specially issues of development finance, transfer of resources, external debt technology transfer.
+:::
+
+::: legal-clause
+18\. Preparation of briefs and materials on financial and economic questions relating to Bangladesh’s participation in the UN and allied organisations, Commonwealth Conference, Non-allied Conference, Organisation of Islamic Conference, South Asian Association for Regional Co-operation (SAARC), etc.
+:::
+
+::: legal-clause
+19\. Fellowship and Foundations:
+:::
+
+::: sub-clause
+(a) Programming and Management of fellowships, scholarship and foreign training offers from bilateral and multilateral sources including liaison with Asia Foundation, Ford Foundation, British Council, IRDC and ADC.
+:::
+
+::: sub-clause
+(b) Liaison with Allocation Committee, Selection Committee I/II particularly Ministry of Public Administration and other Ministry/Division concerned.
+:::
+
+::: sub-clause
+(c) Offer of technical assistance by Bangladesh.
+:::
+
+::: legal-clause
+20\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+21\. Administration and control of subordinate offices and organisation (if any) under this Division.
+:::
+
+::: legal-clause
+22\. Liaison with International Organisations and matters relating to treaties and agreement with other countries and world bodies relating to subjects allocated to this Division.
+:::
+
+::: legal-clause
+23\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+24\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+25\. Fees in respect on any of the subjects allotted to this Division except fees taken in courts
+:::
+
+<!-- Original page 40 begins -->
+
+## C. Internal Resources Division
+
+::: legal-clause
+1\. Raising of necessary domestic revenue for the Government.
+:::
+
+::: legal-clause
+2\. Matters relating to all taxes, customs, duties, fees, etc. including Income Tax, Sales Tax, Excise duties, Customs duties, Fees, etc. other than land revenue.
+:::
+
+::: legal-clause
+3\. Lotteries.
+:::
+
+::: legal-clause
+4\. All Committees and Commissions on taxation and internal resources mobilisation.
+:::
+
+::: legal-clause
+5\. National Savings.
+:::
+
+::: legal-clause
+6\. Stamps duties.
+:::
+
+::: legal-clause
+7\. Supply and distribution of all kinds of stamps and administration of the Stamps Act, 1899 (II of 1899) and the rules made thereunder.
+:::
+
+::: legal-clause
+8\. Any other matters relating to internal resources mobilisation.
+:::
+
+::: legal-clause
+9\. Administration of B.C.S (Customs and Excise).
+:::
+
+::: legal-clause
+10\. Administration of B.C.S (Taxation).
+:::
+
+::: legal-clause
+11\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+12\. Administration and control of subordinate offices and organisations (if any) under this Division.
+:::
+
+::: legal-clause
+13\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+14\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+15\. Inquiries and statistics of any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+16\. Fees in respect of any of the subjects allotted to this Division except fees taken in courts.
+:::
+
+<!-- Original page 41 begins -->
+
+## <sup>1</sup>\[D. Financial Institutions Division
+
+::: legal-clause
+1\. Administration and interpretation of the Bangladesh Bank Order, 1972 (P.O. No. 127 of 1972) and orders relating to specialized banks and other matters relating to state owned banks, insurance and financial institutions.
+:::
+
+::: legal-clause
+2\. Insurance and law of insurance.
+:::
+
+::: legal-clause
+3\. Banking including Cooperative Banking.
+:::
+
+::: legal-clause
+4\. Regulation of share market and future markets.
+:::
+
+::: legal-clause
+5\. Coordination of matters relating to:
+:::
+
+::: sub-clause
+(a) Capital issue;
+:::
+
+::: sub-clause
+(b) Credit rate policy;
+:::
+
+::: sub-clause
+(c) Interest rate policy.
+:::
+
+::: legal-clause
+6\. Review of investment policies and programmes.
+:::
+
+::: legal-clause
+7\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+8\. Administration and control of subordinate offices and organizations under this Division.
+:::
+
+::: legal-clause
+9\. Matters relating to micro-credit and micro-finance.
+:::
+
+::: legal-clause
+10\. Matters relating to prevention of money laundering and financial terrorism.
+:::
+
+::: legal-clause
+11\. Formulation and implementation of policies on matters relating to this Division.
+:::
+
+::: legal-clause
+12\. Liaison with International Organizations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+13\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+14\. Inquiries and statistics of any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+15\. Fees in respect of any of the subjects allotted to this Division except fees taken in Courts.\]
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. No. 98-Law/2017, Dated: 25 April 2017 and. S.R.O. No. 99-Law/2017, Dated 25 April 2017
+:::

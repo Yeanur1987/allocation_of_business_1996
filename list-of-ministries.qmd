@@ -1,0 +1,167 @@
+---
+title: "LIST OF MINISTRIES AND DIVISIONS"
+number-sections: false
+toc: false
+---
+
+::: {.ministry-list .table-scroll}
+|                                                               |        | Pages |
+|:---------------------|:--------------------------:|---------------------:|
+| 1\. President’s Office                                        | ..　.. |     1 |
+| 　 A. Public Division                                         | ..　.. |     1 |
+| 　 B. Personal Division                                       | ..　.. |   1-2 |
+| 2\. Prime Minister’s Office                                   | ..　.. |     3 |
+| 3\. Armed Forces Division                                     | ..　.. |     4 |
+| 4\. Cabinet Division                                          | ..　.. |   5-6 |
+| ^1^\[5 \*　\*　\*\]                                           | ..　.. |     7 |
+| ^2^\[6. Ministry of Chittagong Hill Tracts Affairs\]          | ..　.. |     7 |
+| ^3^\[7. Ministry of Primary and Mass Education\]              | ..　.. |   8-9 |
+| 8\. Ministry of Agriculture                                   | ..　.. |    10 |
+| 9\. Ministry of Civil Aviation and Tourism                    | ..　.. |    11 |
+| \[10. Ministry of Commerce\]                                  | ..　.. | 12-13 |
+| ^4^\[11. Ministry of Road Transport and Bridges               | ..　.. |    14 |
+| 　 A. Road Transport and Highways Division \]                 | ..　.. |    14 |
+| 　 B. Bridges Division                                        | ..　.. | 15-16 |
+| 12\. Ministry of Cultural Affairs                             | ..　.. |    17 |
+| 13\. Ministry of Defence                                      | ..　.. |    18 |
+| ^5^\[14. Ministry of Food                                     | ..　.. | 19-20 |
+| ^6^\[15. Ministry of Education                                | ..　.. |    21 |
+| 　 A. Secondary and Higher Education Division                 | ..　.. | 21-23 |
+| 　 B. Technical and Madrasah Education Division\]             | ..　.. | 23-25 |
+| ^7^\[16. Ministry of Power, Energy and Mineral Resources      | ..　.. |    26 |
+| 　 A. Power Division                                          | ..　.. |    26 |
+| 　 B. Energy and Mineral Resources Division\]                 | ..　.. |    27 |
+| ^8^\[17. Ministry of Environment, Forest and Climate Change\] | ..　.. |    28 |
+:::
+
+::: original-footnotes
+Note:
+
+1\. 5“Election Commission Secretariat” heading & its entries deleted vide S.R.O. No. 319-Law/2008-CD-4/2/2007-Rules, Dated 25 November 2008
+
+2\. Amended vide Cabinet Division Notification No. CD-4/2/97-Rules/69, Dated 29 June 2000
+
+3\. Amended vide Cabinet Division Notification No. CD-4/2/2001-Rules(Part-2)/01, Dated 02 January 2003
+
+4\. Amended vide S. R. O. No. 228-Law/2014 Dated 03 September 2014
+
+5\. Amended vide Cabinet Division Notification No. 96, Dated 13 September 2012 & S. R. O. No. 320-Law/2012, Dated 13 September 2012
+
+6\. Amended vide Cabinet Division Notification No. 120, Dated 30 November 2016 & S. R. O No. 359-Law/2016, Dated 01 December 2016
+
+7\. Amended vide Cabinet Division Notification No.CD-4/1/94-Rules(Part-2)/58, Dated 15 May 2001
+
+8\. Amended vide Notification No. 96; Dated 20 June 2018
+:::
+
+::: page-break
+:::
+
+::: division-heading
+ii
+:::
+
+::: {.ministry-list .table-scroll}
+|   |   | Pages |
+|:---------------------|:--------------------------:|---------------------:|
+| ^1^\[18. Ministry of Public Administration\] | ..　.. | 29-32 |
+| 　 (A) Bangladesh Public Service Commission Secretariat | ..　.. | 33 |
+| 19\. Ministry of Fisheries and Livestock | ..　.. | 34-35 |
+| ^2^\[20. Ministry of Finance : | ..　.. | 36 |
+| 　 A. Finance Division | ..　.. | 36-37 |
+| 　 B. Economic Relation Division | ..　.. | 38-39 |
+| 　 C. Internal Resources Division | ..　.. | 40 |
+| 　 ^3^\[D. Financial Institutions Division\] | ..　.. | 41 |
+| 21\. Ministry of Foreign Affairs | ..　.. | 42-43 |
+| ^4^\[22. Ministry of Health and Family Welfare | ..　.. | 44 |
+| 　 A. Health Services Division | ..　.. | 44-46 |
+| 　 B. Medical Education and Family Welfare Division\] | ..　.. | 47-48 |
+| ^5^\[23. Ministry of Home Affairs | ..　.. | 49-50 |
+| 24\. Ministry of Housing and Public Works | ..　.. | 51-52 |
+| 25\. Ministry of Industries | ..　.. | 53-54 |
+| ^6^\[26. Ministry of Information and Broadcasting\] | ..　.. | 55-56 |
+| ^7^\[27. Ministry of Textiles and Jute\] | ..　.. | 57-58 |
+| ^8^\[28. Ministry of Labour and Employment\] | ..　.. | 59-60 |
+| ^9^\[29. Ministry of Law, Justice and Parliamentary Affairs | ..　.. | 61 |
+| 　 A. Law and Justice Division | ..　.. | 61-62 |
+| 　 B. Legislative and Parliamentary Affairs Division | ..　.. | 63-64 |
+| 　 C. Parliament Secretariat\] | ..　.. | 65 |
+| 30\. Ministry of Land | ..　.. | 66-67 |
+| 31\. Ministry of Local Government, Rural Development and Co-operatives |  | 68 |
+| 　 A. Local Government Division | ..　.. | 68-69 |
+| 　 B. Rural Development and Co-operatives Division | ..　.. | 70 |
+:::
+
+::: original-footnotes
+Note:
+
+1\. Amended vide Cabinet Division’s Notification No.43, Dated 28 April 2011
+
+2\. Amended vide S.R.O. No. 7-Law/2010-CD-4(6)/2009, Dated 06 January 2010
+
+3\. Amended vide S.R.O. No. 98-Law/2017, Dated 25 April 2017
+
+4\. Amended vide S. R. O. No. 61-Law/2017, Dated 16 March 2017 & S. R. O. No. 62-Law/2017, Dated 16 March 2017
+
+5\. Amended vide S. R. O. No. 357 & 358-Law/2025, Dated 3 September 2025
+
+6\. Amended vide S.R.O. No. 76-Law/2017, Dated 15 March 2021
+
+7\. Amended vide S. R. O. No. 82-Law/2008-CD-4/4/2008-Rules, Dated 31 March 2008 & No. CD-4/5/2003-Rules/42 Dated 06 May 2004
+
+8\. Amended vide Cabinet Division Notification No. CD-4/2/2001-Rules/156, Dated 20 December 2001 & S.R.O. No. 231-Law/2008-CD-4/5/2008-Rules, Dated 24 July 2008
+
+9\. Amended vide S.R.O. No. 273-Law/2009-CD-4(1)/2009-Rules, Dated 23 December 2009
+:::
+
+::: page-break
+:::
+
+::: division-heading
+iii
+:::
+
+::: {.ministry-list .table-scroll}
+|   |   | Pages |
+|:---------------------|:--------------------------:|---------------------:|
+| ^1^\[32. Ministry of Planning | ..　.. | 71 |
+| 　 A. Planning Division | ..　.. | 71-72 |
+| 　 ^2^\[B. Statistics and Informatics Division\] | ..　.. | 73-74 |
+| 　 C. Implementation, Monitoring and Evaluation Division\] |  | 75 |
+| ^3^\[33. Ministry of Posts, Tele-communications and Information Technology |  | 76 |
+| 　 ^4^A. Post and Telecommunications Division\] | ..　.. | 76-77 |
+| 　 B. Information and Communication Technology Division\] | .. | 78 |
+| 34\. Ministry of Religious Affairs | ..　.. | 79 |
+| ^5^\[35 Ministry of Disaster Management and Relief\] | ..　.. | 80-81 |
+| 36\. Ministry of Shipping | ..　.. | 82 |
+| 37\. Ministry of Social Welfare | ..　.. | 83 |
+| 38\. Ministry of Women and Children Affairs | ..　.. | 84-85 |
+| 39\. Ministry of Water Resources | ..　.. | 86 |
+| 40\. Ministry of Youth and Sports | ..　.. | 87 |
+| ^6^\[41. Ministry of Liberation War Affairs\] | ..　.. | 88-89 |
+| ^7^\[42. Ministry of Expatriates’ Welfare and Overseas Employment\] | .. | 90 |
+| ^8^\[43 Ministry of Railways\] | ..　.. | 91 |
+| ^9^\[44. Ministry of Science & Technology\] | ..　.. | 92-93 |
+:::
+
+::: original-footnotes
+Note:
+
+1\. Amended vide S.R.O. No. 124-Law/2010, Dated 25 April 2010
+
+2\. Amended vide S.R.O. No. 64-Law/2012, Dated 01 March 2012
+
+3\. Amended vide S.R.O. No. 24 & 25-Law/2014, Dated 10th February 2014
+
+4\. Amended vide S.R.O. NO. 338 –Law/2018, Dated 19th November 2018
+
+5\. Amended vide Cabinet Division Notification No. 96, Dated 13 September 2012 & S.R.O No. 320-Law/2012, Dated 13 September 2012
+
+6\. Amended vide Cabinet Division Notification No. CD-4/2/2001-Rules/122(150), Dated 23 October 2001 & S.R.O No. 231-Law/2008-CD-4/5/2008-Rules, Dated 24 July 2008.
+
+7\. Amended vide Cabinet Division Notification No. CD-4/2/2001-Rules/156, Dated 20 December 2001 & S.R.O No. 231-Law/2008-CD-4/5/2008-Rules, Dated 24 July 2008
+
+8\. Amended vide S.R.O. No.361 & 362-Law/2011, Dated 04 December 2011
+
+9\. Amended vide S.R.O. No.364 & 365-Law/2011, Dated 04 December 2011
+:::

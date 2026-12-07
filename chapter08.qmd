@@ -1,0 +1,99 @@
+---
+title: "8. MINISTRY OF AGRICULTURE"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 10 -->
+
+::: legal-clause
+1\. Agricultural research and education.
+:::
+
+::: legal-clause
+2\. Agricultural extension and training.
+:::
+
+::: legal-clause
+3\. Soil survey.
+:::
+
+::: legal-clause
+4\. Specifications of agricultural implements and machineries.
+:::
+
+::: legal-clause
+5\. Communication with International Organisations.
+:::
+
+::: legal-clause
+6\. Development of crops, viz, cotton, tobacco, vegetables and fruits, wheat etc.
+:::
+
+::: legal-clause
+7\. Marketing of agricultural products.
+:::
+
+::: legal-clause
+8\. Agricultural credit and taccavi loan.
+:::
+
+::: legal-clause
+9\. Agricultural assistance and rehabilitation.
+:::
+
+::: legal-clause
+10\. Agriculturist associations and agricultural co-operatives.
+:::
+
+::: legal-clause
+11\. Planning Cell—preparation, evaluation, preservation and supply of seeds, fertilizers and insecticides.
+:::
+
+::: legal-clause
+12\. Agricultural inputs viz, procurement, installation, management and maintenance of tube-wells and power-pumps.
+:::
+
+::: legal-clause
+13\. Production and preservation of seeds.
+:::
+
+::: legal-clause
+14\. Survey for irrigational purpose.
+:::
+
+::: legal-clause
+15\. Import, management and maintenance of agricultural implements and machineries.
+:::
+
+::: legal-clause
+16\. Preservation of crops.
+:::
+
+::: legal-clause
+17\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+18\. Administration and control of subordinate offices and organisations under this Ministry.
+:::
+
+::: legal-clause
+19\. Administration of B.C.S (Agriculture).
+:::
+
+::: legal-clause
+20\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+21\. All laws on subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+22\. Inquires and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+23\. Fees in respect of any of the subjects allotted to this Ministry except fees taken in courts.
+:::

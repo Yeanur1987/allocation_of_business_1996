@@ -1,0 +1,95 @@
+
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "ALLOCATION OF BUSINESS AMONG THE DIFFERENT MINISTRIES AND DIVISIONS"
+  subtitle: "(Schedule I of the Rules of Business, 1996) — Revised up to September 2026"
+  author: "Cabinet Division, Government of the People's Republic of Bangladesh"
+
+  search: true
+  page-navigation: true
+  reader-mode: true
+
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+
+  chapters:
+    - index.qmd
+    - list-of-ministries.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - chapter06.qmd
+    - chapter07.qmd
+    - chapter08.qmd
+    - chapter09.qmd
+    - chapter10.qmd
+    - chapter11.qmd
+    - chapter12.qmd
+    - chapter13.qmd
+    - chapter14.qmd
+    - chapter15.qmd
+    - chapter16.qmd
+    - chapter17.qmd
+    - chapter18.qmd
+    - chapter19.qmd
+    - chapter20.qmd
+    - chapter21.qmd
+    - chapter22.qmd
+    - chapter23.qmd
+    - chapter24.qmd
+    - chapter25.qmd
+    - chapter26.qmd
+    - chapter27.qmd
+    - chapter28.qmd
+    - chapter29.qmd
+    - chapter30.qmd
+    - chapter31.qmd
+    - chapter32.qmd
+    - chapter33.qmd
+    - chapter34.qmd
+    - chapter35.qmd
+    - chapter36.qmd
+    - chapter37.qmd
+    - chapter38.qmd
+    - chapter39.qmd
+    - chapter40.qmd
+    - chapter41.qmd
+    - chapter42.qmd
+    - chapter43.qmd
+    - chapter44.qmd
+
+
+lang: en
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+
+    mainfont: "Georgia"
+    fontsize: 18px
+    linestretch: 1.8
+
+    toc: true
+    toc-title: "On this page"
+    toc-location: right
+    toc-depth: 4
+
+    number-sections: false
+
+    smooth-scroll: true
+
+    linkcolor: "#245580"
+
+    grid:
+      sidebar-width: 300px
+      body-width: 950px
+      margin-width: 270px
+      gutter-width: 1.5rem

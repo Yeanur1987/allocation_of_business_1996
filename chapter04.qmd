@@ -1,0 +1,161 @@
+---
+title: "4. CABINET DIVISION"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 5 -->
+
+::: legal-clause
+1\. Secretarial work for the Cabinet and its Committees.
+:::
+
+::: legal-clause
+2\. Custody of papers and documents of the Cabinet and Committees and their decisions.
+:::
+
+::: legal-clause
+3\. Review of progress and implementation of Cabinet and Committee decisions.
+:::
+
+::: legal-clause
+4\. Remuneration and privileges of the President, Prime Minister and other Ministers.
+:::
+
+::: legal-clause
+5\. Immunity of the President.
+:::
+
+::: legal-clause
+6\. Administration of Oath of the President and resignation of the President.
+:::
+
+::: legal-clause
+7\. Rules of Business and Allocation of Business among the different Ministries and Divisions.
+:::
+
+::: legal-clause
+^1^\[8. Matters relating to Toshakhana.\]
+:::
+
+::: legal-clause
+9\. Flag Rules, National Anthem Rules and National Emblem Rules.
+:::
+
+::: {.legal-clause .deleted-provision}
+^2^\[9A　　\*　\* \*\]
+:::
+
+::: legal-clause
+10\. Appointment and resignation of the Prime Minister, Ministers, Ministers of State and Deputy Ministers and administration of their Oath.
+:::
+
+::: legal-clause
+11\. Common services relating to the Prime Minister, Ministers, Ministers of State and Deputy Ministers excluding T.A. and D.A..
+:::
+
+::: legal-clause
+^3^\[11A. All matters relating to Anti-corruption Commission.\]
+:::
+
+::: legal-clause
+12\. Declaration of War.
+:::
+
+::: legal-clause
+13\. Secretaries Committee and Sub-Committees.
+:::
+
+::: legal-clause
+14\. General administration in Upazilas, Districts and Divisions.
+:::
+
+::: legal-clause
+^4^\[15. Matters relating to Warrant of Precedence.\]
+:::
+
+::: legal-clause
+16\. Monitoring of Criminal Justice.
+:::
+
+::: legal-clause
+17\. Nomination for International Awards.
+:::
+
+::: legal-clause
+18\. National Implementation Committee for Administrative Reforms/Reorganisation (NICAR).
+:::
+
+::: original-footnotes
+Note: ^1^ Amended vide S.R.O. No. 32-Law/2024, Dated 12 February 2024
+
+^2^ Omitted vide S.R.O. No. 335-Law/2025, Dated 14 August 2025
+
+^3^ Amended vide S.R.O. No. 322-Law/04-CD-4(5)/2003-Rules, Dated 24 November 2004
+
+^4^ Amended vide S.R.O. No. 32-Law/2024, Dated 12 February 2024
+:::
+
+<!-- Original page 6 begins -->
+
+::: legal-clause
+19\. Administration including financial matters of this Division.
+:::
+
+::: legal-clause
+20\. Administration and supervision of subordinate offices and organisations under this Division.
+:::
+
+::: legal-clause
+21\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+22\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+23\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+24\. Fees in respect of any of the subjects allotted to this Division except Fees taken in courts.
+:::
+
+::: legal-clause
+25\. National Awards and Award giving ceremonies.
+:::
+
+::: legal-clause
+26\. Inter-Ministerial Co-ordination.
+:::
+
+::: legal-clause
+^1^\[27. Preparation of addresses and messages of the President to the Parliament.
+:::
+
+::: legal-clause
+28\. Matters relating to Governance and Reforms.
+:::
+
+::: legal-clause
+29\. Matters relating to National Committee on Security Affairs (NCSA).
+:::
+
+::: legal-clause
+30\. Coordination of matters relating to Civil Registration and Vital Statistics (CRVS) and Social Security Programmes (SSP).
+:::
+
+::: legal-clause
+^2^\[30A. Coordination of Blue Economy.\]
+:::
+
+::: legal-clause
+31\. Such other functions or duties assigned to, or specified for, this Division by any Act.\]
+:::
+
+::: original-footnotes
+Note: ^1^ Amended vide S.R.O. No. 32-Law/2024, Dated 12 February 2024
+
+^2^ Amended vide S.R.O. No. 423-Law/2024, Dated 19 December 2024
+:::

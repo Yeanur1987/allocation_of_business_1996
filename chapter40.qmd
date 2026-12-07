@@ -1,0 +1,107 @@
+---
+title: "40. MINISTRY OF YOUTH AND SPORTS"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 87 -->
+
+::: legal-clause
+1\. All matters relating to youths—their welfare, training and prospects.
+:::
+
+::: legal-clause
+2\. Organisation and mobilisation of the youths for voluntary participation in the development activities of the country.
+:::
+
+::: legal-clause
+3\. Co-ordination of youth services, liaison with concerned Ministries/Divisions.
+:::
+
+::: legal-clause
+4\. Administration of grants-in-aid under specific projects.
+:::
+
+::: legal-clause
+5\. Youth Awards.
+:::
+
+::: legal-clause
+6\. Programmes to encourage a sense of adventure, responsibility, confidence and achievement in youths.
+:::
+
+::: legal-clause
+7\. Research and study on youths and youth development activities.
+:::
+
+::: legal-clause
+8\. Promoting activities for creating employment opportunities for the unemployed and underemployed youths.
+:::
+
+::: legal-clause
+9\. Promotion aid development of games and sports.
+:::
+
+::: legal-clause
+10\. National sports awards.
+:::
+
+::: legal-clause
+11\. Aid from foreign and international bodies in the field of sports.
+:::
+
+::: legal-clause
+12\. Grants-in-aid to sports organisations.
+:::
+
+::: legal-clause
+13\. International Organisations and other international programmes in the field of sports.
+:::
+
+::: legal-clause
+14\. Pride of performance: merit awards in sports.
+:::
+
+::: legal-clause
+15\. Organisation and participation in national and international games and athletics.
+:::
+
+::: legal-clause
+16\. Development publication in the field of sports.
+:::
+
+::: legal-clause
+17\. National bodies relating to sports.
+:::
+
+::: legal-clause
+18\. Exchange of sports team with foreign countries.
+:::
+
+::: legal-clause
+19\. Pension to sportsmen.
+:::
+
+::: legal-clause
+20\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+21\. Administration and control of subordinate offices and organisations under this Ministry.
+:::
+
+::: legal-clause
+22\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+23\. All laws on subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+24\. Inquiries and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+25\. Fees in respect of any of the subjects allotted to this Ministry except fees taken in courts.
+:::

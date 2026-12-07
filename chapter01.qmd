@@ -1,0 +1,115 @@
+---
+title: "1. PRESIDENT’S OFFICE"
+number-sections: false
+toc: true
+---
+
+## A. Public Division
+
+::: legal-clause
+1\. Provide Secretarial service to the President in discharge of his constitutional, legal and executive functions as the Head of the Republic.
+:::
+
+::: legal-clause
+2\. Administer and disburse President’s discretionary funds.
+:::
+
+::: legal-clause
+3\. Secretarial assistance in the preparation of President’s speeches and messages.
+:::
+
+::: legal-clause
+4\. Administration including financial matters of the Division.
+:::
+
+::: legal-clause
+5\. Public relation and press.
+:::
+
+::: legal-clause
+6\. Welfare of staff of this Division.
+:::
+
+::: legal-clause
+7\. Inquiries and statistics on any of the subject allotted to this Division.
+:::
+
+::: legal-clause
+8\. Perform such other function as may be assigned by the President.
+:::
+
+::: legal-clause
+9\. Fees in respect of any of the subject allotted to this Division except fees taken in courts.
+:::
+
+::: legal-clause
+10\. All laws on subjects allotted to this Division.
+:::
+
+## B. Personal Division
+
+::: legal-clause
+1\. Household affairs of the President.
+:::
+
+::: legal-clause
+2\. Arrangements for all ceremonial functions i.e. presentation of credentials by foreign diplomats, State Banquets receptions. Oath taking, presentation of gallantry and national awards.
+:::
+
+::: legal-clause
+3\. Reception and entertainment of Foreign Heads of States and Foreign Dignitaries and other VIP’s.
+:::
+
+::: legal-clause
+4\. Maintenance and furnishing of the office and official residence of the President.
+:::
+
+::: legal-clause
+5\. Security and protection of the person of the President as per Rules.
+:::
+
+::: legal-clause
+6\. Operation, Direction and Supervision of President’s Guard Regiments (PGR).
+:::
+
+::: legal-clause
+7\. Tours of President home and abroad.
+:::
+
+::: legal-clause
+8\. State conveyance of the President.
+:::
+
+<!-- Original page 2 begins -->
+
+::: legal-clause
+9\. Procurement and maintenance of transports of the President and his household.
+:::
+
+::: legal-clause
+10\. Engagement schedules of the President.
+:::
+
+::: legal-clause
+11\. Welfare of staff of this Division.
+:::
+
+::: legal-clause
+12\. Administration including financial matters of this division.
+:::
+
+::: legal-clause
+13\. Pension and other facilities of ex-Presidents.
+:::
+
+::: legal-clause
+14\. Fees in respect of any of the subject allotted to this Division except fees taken in courts.
+:::
+
+::: legal-clause
+15\. Perform such other functions as may be assigned by the President.
+:::
+
+::: legal-clause
+16\. All laws on subjects allotted to this Division.
+:::

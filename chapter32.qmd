@@ -1,0 +1,273 @@
+---
+title: "32. MINISTRY OF PLANNING"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 71 -->
+
+## <sup>1</sup>\[A. Planning Division
+
+::: legal-clause
+1\. Preparation of national plans-annual, five-year and perspective for the economic and social development of the country in accordance with the socio- economic objectives of the Government of Bangladesh.
+:::
+
+::: legal-clause
+2\. Preparation of annual development programmes within the framework of national plan and formulation of policies for the implementation and impact on the economy.
+:::
+
+::: legal-clause
+3\. Periodic review of national development plan, study of its implications and impact on the economy.
+:::
+
+::: legal-clause
+4\. Review on selective basis the operational Performance of various sectors of the economy.
+:::
+
+::: legal-clause
+5\. Evaluating plan, performance & watching the progress of plan implementation on a continuous basis in order to prepare evaluation on national plans.
+:::
+
+::: legal-clause
+6\. Study of important economic issues and formulation of economic policies and measures.
+:::
+
+::: legal-clause
+7\. Evaluation of external debts and submission of reports thereon along with evaluation of national plans.
+:::
+
+::: legal-clause
+8\. Undertaking and promoting economic research and initiating surveys and investigations needed to support effective planning and development.
+:::
+
+::: legal-clause
+9\. Advice on the nature of the machinery for securing efficient execution of national plans, annual programmes and economic policies.
+:::
+
+::: legal-clause
+10\. Stimulating and where necessary initiating project formulation examining and tendering advice on programmes and projects with a view to determining their consistency with the national objectives.
+:::
+
+::: legal-clause
+11\. Reviewing the progress of implementation of approved projects, particularly aided projects; identifying the causes of delays and difficulties in the implementation of projects and proposing solutions thereof.
+:::
+
+::: legal-clause
+12\. Co-ordination of development activities of various Ministries/Divisions and their agencies where such activities are inter-related or inter-dependent.
+:::
+
+::: legal-clause
+13\. Co-ordination of economic policies which have across the economy impact or involve more than one Ministry/Division.
+:::
+
+::: legal-clause
+14\. To act as the National Focal Point on New and Renewable Sources of Energy as well as perform the co-ordinating role on all energy related inter-ministerial matters.
+:::
+
+::: legal-clause
+15\. Administration of B.C.S (Economic) Cadre Officers.
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. No. 124-Law/2010, Dated 25 April 2010
+:::
+
+<!-- Original page 72 begins -->
+
+::: legal-clause
+16\. Secretariat administration including financial matters relating to their Division.
+:::
+
+::: legal-clause
+17\. Administration and control of subordinate offices and organisations under this division.
+:::
+
+::: legal-clause
+18\. Issuance of rules and guide-lines for preparation and processing of development projects at national and Upazila levels.
+:::
+
+::: legal-clause
+19\. To act as the National Focal Point on private investment in all sectors as well as playing the co-ordinating role on all matter relating to private sectors.
+:::
+
+::: legal-clause
+20\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+21\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+22\. Inquiries and statistics on any of the subjects allotted to this Division.
+:::
+
+::: legal-clause
+23\. Fees in respect of any of the subjects allotted to this Division except fees taken in courts.
+:::
+
+<!-- Original page 73 begins -->
+
+## <sup>1</sup>\[B. Statistics and Informatics Division
+
+::: legal-clause
+1\. All matters relating to Statistics and Informatics.
+:::
+
+::: legal-clause
+2\. Formulation and revision of policy on Statistics and Informatics.
+:::
+
+::: legal-clause
+3\. Preparation, maintenance and revision of National Population Register (NPR) as a central repository jointly with other government agencies.
+:::
+
+::: legal-clause
+4\. Providing assistance for creation and maintenance of departmental system linked to NPR.
+:::
+
+::: legal-clause
+5\. Providing NPR-based services securely to various government and non-government agencies and ensuring appropriate access control.
+:::
+
+::: legal-clause
+6\. Development and maintenance of standard for data structure within the government and capacity building of various government agencies in this regard.
+:::
+
+::: legal-clause
+7\. Development and maintenance of central Geographical Information System (GIS) platform.
+:::
+
+::: legal-clause
+8\. Providing assistance for integration of GIS from other agencies into the central GIS platform.
+:::
+
+::: legal-clause
+9\. Preparation and revision of National Strategy for Development of Statistics (NSDS).
+:::
+
+::: legal-clause
+10\. Conducting periodic censuses on population and housing, agricultural and economic activities.
+:::
+
+::: legal-clause
+11\. Conducting surveys on socio-economic, demographic and other field of activities.
+:::
+
+::: legal-clause
+12\. Preparation and maintenance of official statistics on vital events, agriculture, manufacturing, foreign trade and other socio-economic activities.
+:::
+
+::: legal-clause
+13\. Compilation of national accounts and price statistics.
+:::
+
+::: legal-clause
+14\. Processing and dissemination of all official statistics.
+:::
+
+::: legal-clause
+15\. Coordination of statistical requirements and methodologies for the country by various national and international agencies in line with international standards.
+:::
+
+::: legal-clause
+16\. Ensuring elimination of duplication in statistics through coordination with various national and international agencies.
+:::
+
+::: legal-clause
+17\. Authentication of statistics generated or collected by government agencies for national and international use.
+:::
+
+::: legal-clause
+18\. Organization and establishment of data bank and electronic data processing system; maintenance of necessary digital archives.
+:::
+
+::: legal-clause
+19\. Inquires and statistics on any of the subjects allotted to this Division.
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. No. 64 & 65-Law/2012, Dated 01 March 2012
+:::
+
+<!-- Original page 74 begins -->
+
+::: legal-clause
+20\. Providing consultancy services on subjects allotted to this Division.
+:::
+
+::: legal-clause
+21\. Providing secretarial services to National Statistical Council.
+:::
+
+::: legal-clause
+22\. Administration of BCS (Statistics) Cadre and Non-cadre officers in this Division.
+:::
+
+::: legal-clause
+23\. Secretarial and financial administration relating to this Division.
+:::
+
+::: legal-clause
+24\. Administration and control of subordinate offices and organizations under this Division.
+:::
+
+::: legal-clause
+25\. Implementation of projects and programmes under this Division.
+:::
+
+::: legal-clause
+26\. Conducting research and training on Statistics and Informatics.
+:::
+
+::: legal-clause
+27\. Liaison with International Organizations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Division.
+:::
+
+::: legal-clause
+28\. All laws on subjects allotted to this Division.
+:::
+
+::: legal-clause
+29\. Determination and collection of fees in respect of any of the subjects allotted to this Division except fees taken in courts.
+:::
+
+::: legal-clause
+30\. Performing of any other duties related to Statistics and Informatics entrusted by the Government.\]
+:::
+
+<!-- Original page 75 begins -->
+
+## C. Implementation, Monitoring and Evaluation Division
+
+::: legal-clause
+1\. Monitoring and Evaluation of the implementation of development projects included in the Annual Development Programme.
+:::
+
+::: legal-clause
+2\. Collection and compilation of project-wise data for preparing quarterly, annual and periodical progress reports for information of the President, NEC, ECNEC, Ministries and other concerned.
+:::
+
+::: legal-clause
+3\. Rendering such advisory or consultancy services to Ministries/Agencies concerned on implementation of projects as and when necessary.
+:::
+
+::: legal-clause
+4\. Field inspection of projects for on the spot verification of implementation status and such other Co-ordination works as may be necessary for the removal of implementation problems, if any, with the assistance of related Ministries/Agencies.
+:::
+
+::: legal-clause
+5\. Submission of project inspection reports to the President and Ministers concerned when attention at such levels are considered necessary.
+:::
+
+::: legal-clause
+6\. Matters relating to Central Procurement Technical Unit (CPTU).
+:::
+
+::: legal-clause
+7\. Matters relating to The Public Procurement Regulations.
+:::
+
+::: legal-clause
+8\. Such other functions as may be assigned to the Division by the President from time to time.\]
+:::

@@ -1,0 +1,119 @@
+---
+title: "2. PRIME MINISTER’S OFFICE"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 3 -->
+
+::: legal-clause
+1\. Secretarial assistance to the Prime Minister.
+:::
+
+::: legal-clause
+2\. Assistance to the Prime Minister in the discharge of his responsibilities as and when necessary.
+:::
+
+::: legal-clause
+3\. Assistance to the Prime Minister in the discharge of his Parliamentary responsibilities.
+:::
+
+::: legal-clause
+4\. Matters relating to Political Affairs.
+:::
+
+::: legal-clause
+5\. Administration including financial matters of this office.
+:::
+
+::: legal-clause
+6\. National Security Intelligence (NSI).
+:::
+
+::: legal-clause
+7\. Co-ordination of all Intelligence Agencies.
+:::
+
+::: {.legal-clause .deleted-provision}
+^1^\[8　\*　\*　\*\]
+:::
+
+::: legal-clause
+9\. NGO Affairs.
+:::
+
+::: legal-clause
+^2^\[9A. Matters Relating to Bangladesh Investment Development Authority.\]
+:::
+
+::: legal-clause
+10\. Bangladesh Export Processing Zones Authority.
+:::
+
+::: {.legal-clause .deleted-provision}
+^3^\[　\*　\*　\*\]
+:::
+
+::: legal-clause
+11\. Administration and Supervision of subordinate offices and organisations under this office.
+:::
+
+::: legal-clause
+12\. Press and public relations.
+:::
+
+::: legal-clause
+13\. Prime Minister’s Security including Special Security Force.
+:::
+
+::: legal-clause
+14\. Administration of Prime Minister’s Discretionary Fund.
+:::
+
+::: legal-clause
+15\. Messages and speeches of the Prime Minister.
+:::
+
+::: legal-clause
+16\. Reception of Foreign Heads of Government and dignitaries.
+:::
+
+::: legal-clause
+17\. Arrangement of Protocol and Ceremonials.
+:::
+
+::: legal-clause
+18\. Tours of the Prime Minister inside country (Foreign tours to be organised by the Ministry of Foreign Affairs).
+:::
+
+::: legal-clause
+19\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this office.
+:::
+
+::: legal-clause
+^4^\[19A. Development and welfare of the tribal people, other than those of the “Chittagong Hill Tracts.”\]
+:::
+
+::: legal-clause
+20\. All laws on subjects allotted to this office.
+:::
+
+::: legal-clause
+21\. Inquiries and statistics on any of the subjects allotted to this office.
+:::
+
+::: legal-clause
+22\. Fees in respect of any of the subjects allotted to this office except fees taken in courts.
+:::
+
+::: legal-clause
+23\. Such other functions as may be assigned to this office from time to time.
+:::
+
+::: original-footnotes
+Note: 1.Deleted vide S.R.O. No. 322-law/04-CD-4(5)/2003-Rules, Dated 24 November 2004
+
+^2,3^ Amended vide S.R.O. No. 346-law/2018, Dated 25 November 2018
+
+^4.^ Amended vide Cabinet Division Notification No. CD-4/2/97-Rules/69, Dated 29 June 2000
+:::

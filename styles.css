@@ -1,0 +1,1248 @@
+
+/* ==========================================================
+   ALLOCATION OF BUSINESS AMONG THE DIFFERENT
+   MINISTRIES AND DIVISIONS
+
+   Schedule I of the Rules of Business, 1996
+   Revised up to September 2026
+
+   Project: allocation_of_business_1996
+   File: styles.css
+   ========================================================== */
+
+
+/* ==========================================================
+   01. GLOBAL DESIGN VARIABLES
+   ========================================================== */
+
+:root {
+  --primary-color: #20374e;
+  --secondary-color: #245580;
+  --accent-color: #b49b6b;
+
+  --text-color: #252525;
+  --muted-color: #626c76;
+
+  --background-color: #ffffff;
+  --light-background: #f5f7fa;
+  --border-color: #d8dfe6;
+  --hover-background: #e8eef5;
+
+  --body-font: Georgia, "Times New Roman", serif;
+  --navigation-font: -apple-system, BlinkMacSystemFont,
+                     "Segoe UI", Arial, sans-serif;
+
+  --body-font-size: 18px;
+  --body-line-height: 1.8;
+}
+
+
+/* ==========================================================
+   02. GENERAL BODY FORMATTING
+   ========================================================== */
+
+body {
+  font-family: var(--body-font);
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+main.content {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+main.content p {
+  margin-top: 0;
+  margin-bottom: 1em;
+  line-height: 1.8;
+  text-align: left;
+  orphans: 3;
+  widows: 3;
+}
+
+::selection {
+  background-color: #dce9f5;
+  color: #172e45;
+}
+
+
+/* ==========================================================
+   03. BOOK TITLE AND SUBTITLE
+   ========================================================== */
+
+.quarto-title h1.title {
+  font-family: var(--body-font);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary-color);
+  margin-bottom: 0.8rem;
+}
+
+.quarto-title .subtitle {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--muted-color);
+}
+
+.quarto-title-meta {
+  font-family: var(--navigation-font);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted-color);
+}
+
+
+/* ==========================================================
+   04. CHAPTER HEADINGS
+   ========================================================== */
+
+main.content h1 {
+  font-family: var(--body-font);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.6rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+main.content h2 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--primary-color);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+main.content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--secondary-color);
+  margin-top: 1.7rem;
+  margin-bottom: 0.8rem;
+}
+
+main.content h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+main.content h5,
+main.content h6 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+main.content h1,
+main.content h2,
+main.content h3,
+main.content h4 {
+  scroll-margin-top: 80px;
+}
+
+
+/* ==========================================================
+   05. LEGAL PARAGRAPHS
+   ========================================================== */
+
+.legal-text {
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.legal-text p,
+.legal-paragraph {
+  text-align: justify;
+  line-height: 1.8;
+  margin-bottom: 0.9rem;
+  hyphens: none;
+}
+
+.legal-paragraph {
+  padding-left: 2rem;
+  text-indent: -2rem;
+}
+
+.legal-paragraph p {
+  text-indent: inherit;
+}
+
+
+/* ==========================================================
+   06. NUMBERED PROVISIONS AND BUSINESS ITEMS
+   ========================================================== */
+
+main.content ol {
+  padding-left: 2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+main.content ol > li {
+  padding-left: 0.25rem;
+  margin-bottom: 0.7rem;
+  line-height: 1.8;
+}
+
+.legal-list ol > li::marker {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+main.content li > p {
+  margin-bottom: 0.5rem;
+}
+
+.legal-clause {
+  padding-left: 2.5rem;
+  text-indent: -2.5rem;
+  margin-bottom: 0.9rem;
+  line-height: 1.8;
+}
+
+.clause-number {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+
+/* ==========================================================
+   07. SUB-CLAUSES AND SUBDIVISIONS
+   ========================================================== */
+
+main.content ol ol,
+main.content ol ul,
+main.content ul ol,
+main.content ul ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.sub-clause {
+  margin-left: 1.5rem;
+  padding-left: 2rem;
+  text-indent: -2rem;
+  margin-bottom: 0.6rem;
+}
+
+.sub-sub-clause {
+  margin-left: 3rem;
+  padding-left: 2rem;
+  text-indent: -2rem;
+  margin-bottom: 0.6rem;
+}
+
+.division-heading {
+  text-align: center;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-top: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+
+/* ==========================================================
+   08. AMENDMENTS AND DELETED PROVISIONS
+   ========================================================== */
+
+.amendment {
+  color: inherit;
+}
+
+.amendment-note {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--accent-color);
+  margin-top: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.deleted-provision {
+  color: inherit;
+  letter-spacing: normal;
+  margin-top: 0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.original-note {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-top: 1rem;
+}
+
+
+/* ==========================================================
+   09. FOOTNOTES AND SUPERSCRIPTS
+   ========================================================== */
+
+main.content sup {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+}
+
+main.content a[role="doc-noteref"],
+main.content .footnote-ref {
+  color: var(--secondary-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main.content a[role="doc-noteref"]:hover,
+main.content .footnote-ref:hover {
+  text-decoration: underline;
+}
+
+.footnotes,
+section[role="doc-endnotes"] {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.footnotes p,
+.footnotes li,
+section[role="doc-endnotes"] p,
+section[role="doc-endnotes"] li {
+  font-size: inherit;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.footnotes li {
+  margin-bottom: 0.6rem;
+}
+
+.footnotes ol {
+  padding-left: 1.5rem;
+}
+
+.footnote-back {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+.original-footnotes {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+
+.original-footnotes p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+
+/* ==========================================================
+   10. TABLE FORMATTING
+   ========================================================== */
+
+main.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+main.content table thead th {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+main.content table tbody td {
+  padding: 9px 12px;
+  border: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+main.content table tbody tr:nth-child(even) {
+  background-color: var(--light-background);
+}
+
+main.content table tbody tr:hover {
+  background-color: var(--hover-background);
+}
+
+main.content table td p {
+  font-size: inherit;
+  line-height: inherit;
+  margin-bottom: 0.4rem;
+}
+
+main.content table caption {
+  color: var(--primary-color);
+  font-weight: 600;
+  text-align: left;
+  caption-side: top;
+  padding: 0.6rem 0;
+}
+
+.table-scroll,
+.table-responsive {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* ==========================================================
+   11. LIST OF MINISTRIES AND DIVISIONS
+   ========================================================== */
+
+.ministry-list {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.ministry-list td {
+  vertical-align: top;
+}
+
+.ministry-list table {
+  font-size: 0.9rem;
+}
+
+.ministry-list th:first-child,
+.ministry-list td:first-child {
+  width: 65px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ministry-list th:last-child,
+.ministry-list td:last-child {
+  width: 90px;
+  white-space: nowrap;
+}
+
+.ministry-list a {
+  color: var(--secondary-color);
+}
+
+
+/* ==========================================================
+   12. LEFT-HAND CHAPTER SIDEBAR
+   ========================================================== */
+
+#quarto-sidebar {
+  font-family: var(--navigation-font);
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: var(--light-background);
+  border-right: 1px solid var(--border-color);
+}
+
+#quarto-sidebar .sidebar-title {
+  font-family: var(--navigation-font);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--primary-color);
+  padding-bottom: 0.8rem;
+}
+
+#quarto-sidebar .sidebar-title a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+#quarto-sidebar .sidebar-item {
+  margin-bottom: 3px;
+}
+
+#quarto-sidebar .sidebar-item-text {
+  line-height: 1.45;
+}
+
+#quarto-sidebar .sidebar-item-container {
+  border-radius: 4px;
+}
+
+#quarto-sidebar .sidebar-item-container:hover {
+  background-color: var(--hover-background);
+}
+
+#quarto-sidebar a.sidebar-link {
+  color: #34495e;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+#quarto-sidebar a.sidebar-link.active {
+  color: var(--secondary-color);
+  font-weight: 700;
+  background-color: #dfe9f4;
+  border-left: 3px solid var(--secondary-color);
+  padding-left: 8px;
+}
+
+#quarto-sidebar .sidebar-section {
+  margin-bottom: 0.5rem;
+}
+
+
+/* ==========================================================
+   13. RIGHT-HAND TABLE OF CONTENTS
+   ========================================================== */
+
+#quarto-margin-sidebar {
+  font-family: var(--navigation-font);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+#TOC {
+  font-family: var(--navigation-font);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+#toc-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--primary-color);
+  margin-bottom: 0.7rem;
+}
+
+#TOC .nav-link {
+  color: #566473;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#TOC .nav-link:hover {
+  color: var(--secondary-color);
+}
+
+#TOC .nav-link.active {
+  color: var(--secondary-color);
+  font-weight: 600;
+  border-left-color: var(--secondary-color);
+}
+
+
+/* ==========================================================
+   14. SEARCH BOX
+   ========================================================== */
+
+#quarto-search {
+  font-family: var(--navigation-font);
+}
+
+#quarto-search .aa-Form {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+#quarto-search .aa-Form:focus-within {
+  border-color: var(--secondary-color);
+}
+
+#quarto-search input {
+  font-family: var(--navigation-font);
+  font-size: 14px;
+}
+
+.aa-Panel {
+  font-family: var(--navigation-font);
+  font-size: 14px;
+}
+
+
+/* ==========================================================
+   15. HYPERLINKS AND CROSS-REFERENCES
+   ========================================================== */
+
+main.content a {
+  color: var(--secondary-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+main.content a:hover {
+  color: var(--primary-color);
+}
+
+a.anchorjs-link {
+  color: var(--muted-color);
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   16. COVER PAGE
+   ========================================================== */
+
+.cover-page {
+  text-align: center;
+  padding: 3rem 1rem;
+  margin-bottom: 2rem;
+}
+
+.cover-page p {
+  text-align: center !important;
+}
+
+.cover-title {
+  font-family: var(--body-font);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.cover-subtitle {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.cover-edition {
+  font-size: 1.05rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.cover-publisher {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.7;
+  margin-top: 3rem;
+}
+
+.cover-emblem {
+  max-width: 120px;
+  height: auto;
+  display: block;
+  margin: 2rem auto;
+}
+
+.cover-rule {
+  width: 100px;
+  height: 2px;
+  background-color: var(--accent-color);
+  margin: 2rem auto;
+}
+
+
+/* ==========================================================
+   17. PUBLICATION INFORMATION
+   ========================================================== */
+
+.publication-info {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.publication-info p {
+  margin-bottom: 0.6rem;
+}
+
+.publication-note {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--muted-color);
+}
+
+
+/* ==========================================================
+   18. BLOCKQUOTES AND SOURCE NOTES
+   ========================================================== */
+
+main.content blockquote {
+  font-family: var(--body-font);
+  color: inherit;
+  border-left: 3px solid var(--accent-color);
+  background-color: var(--light-background);
+  margin: 1.2rem 0;
+  padding: 0.8rem 1.2rem;
+}
+
+main.content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.source-note {
+  font-size: 0.85rem;
+  color: var(--muted-color);
+  line-height: 1.65;
+}
+
+
+/* ==========================================================
+   19. IMAGES AND FIGURES
+   ========================================================== */
+
+main.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+main.content figure {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+main.content figcaption {
+  font-family: var(--navigation-font);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted-color);
+  text-align: center;
+}
+
+
+/* ==========================================================
+   20. PREVIOUS AND NEXT CHAPTER NAVIGATION
+   ========================================================== */
+
+.page-navigation {
+  font-family: var(--navigation-font);
+  font-size: 14px;
+  line-height: 1.5;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.2rem;
+  margin-top: 3rem;
+}
+
+.page-navigation .pagination-link {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.page-navigation .pagination-link:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.nav-footer {
+  font-family: var(--navigation-font);
+  font-size: 12px;
+  color: var(--muted-color);
+}
+
+
+/* ==========================================================
+   21. TABLET RESPONSIVENESS
+   ========================================================== */
+
+@media screen and (max-width: 991.98px) {
+
+  :root {
+    --body-font-size: 17px;
+  }
+
+  main.content h1 {
+    font-size: 1.75rem;
+  }
+
+  main.content h2 {
+    font-size: 1.4rem;
+  }
+
+  main.content h3 {
+    font-size: 1.2rem;
+  }
+
+  .cover-title {
+    font-size: 1.75rem;
+  }
+
+  main.content table {
+    font-size: 0.85rem;
+  }
+
+}
+
+
+/* ==========================================================
+   22. MOBILE PHONE RESPONSIVENESS
+   ========================================================== */
+
+@media screen and (max-width: 575.98px) {
+
+  :root {
+    --body-font-size: 16px;
+    --body-line-height: 1.75;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  main.content p {
+    line-height: 1.75;
+    text-align: left;
+  }
+
+  .quarto-title h1.title,
+  main.content h1 {
+    font-size: 1.55rem;
+    line-height: 1.4;
+  }
+
+  main.content h2 {
+    font-size: 1.3rem;
+  }
+
+  main.content h3 {
+    font-size: 1.15rem;
+  }
+
+  main.content h4 {
+    font-size: 1.05rem;
+  }
+
+  .legal-text p,
+  .legal-paragraph {
+    text-align: left;
+  }
+
+  .legal-paragraph {
+    padding-left: 1.4rem;
+    text-indent: -1.4rem;
+  }
+
+  .legal-clause {
+    padding-left: 1.7rem;
+    text-indent: -1.7rem;
+  }
+
+  main.content ol {
+    padding-left: 1.5rem;
+  }
+
+  .sub-clause {
+    margin-left: 0.75rem;
+  }
+
+  .sub-sub-clause {
+    margin-left: 1.25rem;
+  }
+
+  #quarto-sidebar {
+    font-size: 14px;
+  }
+
+  main.content table {
+    font-size: 0.8rem;
+  }
+
+  main.content table th,
+  main.content table td {
+    padding: 7px 8px;
+  }
+
+  .table-scroll table {
+    min-width: 480px;
+  }
+
+  .cover-page {
+    padding: 2rem 0.5rem;
+  }
+
+  .cover-title {
+    font-size: 1.5rem;
+  }
+
+  .cover-subtitle {
+    font-size: 1rem;
+  }
+
+  .cover-publisher {
+    font-size: 0.95rem;
+  }
+
+  .cover-emblem {
+    max-width: 90px;
+  }
+
+  .footnotes,
+  .original-footnotes,
+  section[role="doc-endnotes"] {
+    font-size: 0.85rem;
+  }
+
+  .page-navigation {
+    font-size: 12px;
+  }
+
+}
+
+
+/* ==========================================================
+   23. PRINT-FRIENDLY FORMATTING
+   ========================================================== */
+
+@media print {
+
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+
+  body {
+    font-family: "Times New Roman", Georgia, serif !important;
+    font-size: 12pt !important;
+    line-height: 1.5 !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+
+  #quarto-header,
+  #quarto-sidebar,
+  #quarto-margin-sidebar,
+  #quarto-search,
+  #quarto-sidebar-glass,
+  .quarto-secondary-nav,
+  .page-navigation,
+  .nav-footer,
+  .sidebar-toggle,
+  .anchorjs-link,
+  .footnote-back {
+    display: none !important;
+  }
+
+  #quarto-content {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main.content {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  main.content h1,
+  main.content h2,
+  main.content h3,
+  main.content h4 {
+    color: #000000 !important;
+    break-after: avoid-page;
+  }
+
+  main.content h1 {
+    font-size: 18pt !important;
+    border-bottom: 1px solid #000000;
+  }
+
+  main.content h2 {
+    font-size: 15pt !important;
+  }
+
+  main.content h3 {
+    font-size: 13pt !important;
+  }
+
+  main.content p,
+  main.content li {
+    font-size: 12pt;
+    line-height: 1.5;
+    orphans: 3;
+    widows: 3;
+  }
+
+  main.content a {
+    color: #000000 !important;
+    text-decoration: none !important;
+  }
+
+  main.content table {
+    width: 100%;
+    font-size: 10pt !important;
+    border-collapse: collapse;
+  }
+
+  main.content table th,
+  main.content table td {
+    border: 1px solid #000000 !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    padding: 5pt;
+  }
+
+  main.content table td p {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  main.content table thead {
+    display: table-header-group;
+  }
+
+  main.content table tr {
+    break-inside: avoid;
+  }
+
+  .table-scroll,
+  .table-responsive {
+    overflow: visible !important;
+  }
+
+  .table-scroll table {
+    min-width: 0 !important;
+  }
+
+  .footnotes,
+  .original-footnotes,
+  section[role="doc-endnotes"] {
+    font-size: 9pt !important;
+    color: #000000 !important;
+  }
+
+  .footnotes p,
+  .footnotes li,
+  .original-footnotes p,
+  section[role="doc-endnotes"] p,
+  section[role="doc-endnotes"] li {
+    font-size: 9pt !important;
+    line-height: 1.4;
+  }
+
+  .cover-page {
+    break-after: page;
+  }
+
+  .page-break {
+    break-before: page;
+  }
+
+  .no-break {
+    break-inside: avoid;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+}
+
+
+/* ==========================================================
+   24. ACCESSIBILITY AND REDUCED MOTION
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
+
+
+/* ==========================================================
+   END OF STYLESHEET
+   ========================================================== */
+
+
+/* ==========================================================
+   25. ORIGINAL LIST OF MINISTRIES AND DIVISIONS
+   ========================================================== */
+
+.ministry-list table {
+  width: 100%;
+  table-layout: auto;
+  font-family: var(--body-font);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* Ministry names and original serial numbers */
+
+.ministry-list table th:first-child,
+.ministry-list table td:first-child {
+  width: auto;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* Original dotted leaders */
+
+.ministry-list table th:nth-child(2),
+.ministry-list table td:nth-child(2) {
+  width: 55px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Original printed page numbers */
+
+.ministry-list table th:last-child,
+.ministry-list table td:last-child {
+  width: 85px;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Table cell spacing */
+
+.ministry-list table tbody td {
+  padding: 8px 10px;
+  vertical-align: top;
+}
+
+/* Preserve the original amendment superscripts */
+
+.ministry-list sup {
+  font-size: 0.72em;
+  color: var(--secondary-color);
+  font-weight: 600;
+  vertical-align: super;
+}
+
+/* Original amendment notes */
+
+.original-footnotes p {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  text-align: left;
+  margin-bottom: 0.65rem;
+}
+
+/* Mobile devices */
+
+@media screen and (max-width: 575.98px) {
+
+  .ministry-list table {
+    font-size: 14px;
+    min-width: 0;
+  }
+
+  .ministry-list table td,
+  .ministry-list table th {
+    padding: 6px;
+  }
+
+  .ministry-list table th:nth-child(2),
+  .ministry-list table td:nth-child(2) {
+    width: 35px;
+  }
+
+  .ministry-list table th:last-child,
+  .ministry-list table td:last-child {
+    width: 50px;
+  }
+
+  .original-footnotes p {
+    font-size: 13px;
+  }
+
+}
+
+/* Printing */
+
+@media print {
+
+  .ministry-list table {
+    font-size: 10pt !important;
+    min-width: 0 !important;
+  }
+
+  .ministry-list table tr {
+    break-inside: avoid;
+  }
+
+  .ministry-list sup {
+    color: #000000 !important;
+  }
+
+  .original-footnotes p {
+    font-size: 9pt !important;
+  }
+
+}
+
+
+/* =========================================
+   ORIGINAL PRINTING AND PUBLICATION DETAILS
+   ========================================= */
+
+.publication-information {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid #b49b6b;
+  font-size: 0.85em;
+  line-height: 1.7;
+  text-align: center;
+  color: #555555;
+}
+
+.publication-information p {
+  margin-bottom: 0.5rem;
+}
+
+/* Mobile formatting */
+
+@media screen and (max-width: 768px) {
+  .publication-information {
+    margin-top: 2rem;
+    font-size: 0.8em;
+    padding-top: 1rem;
+  }
+}
+
+/* Print formatting */
+
+@media print {
+  .publication-information {
+    break-inside: avoid;
+    color: #000000;
+    border-top: 1px solid #777777;
+  }
+}
+

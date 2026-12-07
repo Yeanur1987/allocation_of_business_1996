@@ -1,0 +1,59 @@
+---
+title: "9. MINISTRY OF CIVIL AVIATION AND TOURISM"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 11 -->
+
+::: legal-clause
+1\. Civil Aviation—all matters relating to air space control, flight safety, aeronautical inspection, licensing of aircraft and air crew, administration of airports and aerodromes, etc.
+:::
+
+::: legal-clause
+2\. Airways and air services.
+:::
+
+::: legal-clause
+3\. Co-ordination and research relating to this Ministry.
+:::
+
+::: legal-clause
+4\. Legislation relating to civil aviation and tourism.
+:::
+
+::: legal-clause
+5\. Air priority.
+:::
+
+::: legal-clause
+6\. Registration of travel agencies.
+:::
+
+::: legal-clause
+7\. Classification of hotels.
+:::
+
+::: legal-clause
+8\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+9\. Administration and control of subordinate offices and organisations under this Ministry.
+:::
+
+::: legal-clause
+10\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subject allotted to this Ministry.
+:::
+
+::: legal-clause
+11\. All laws on subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+12\. Inquiries and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+13\. Fees in respect of any of the subjects allotted to this Ministry except fees taken in courts.
+:::

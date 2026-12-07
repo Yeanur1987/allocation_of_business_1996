@@ -1,0 +1,111 @@
+---
+title: "36. MINISTRY OF SHIPPING"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 82 -->
+
+::: legal-clause
+1\. Ports.
+:::
+
+::: legal-clause
+2\. Light-house and light-ships.
+:::
+
+::: legal-clause
+3\. Navigation, Shipping, Maritime Administration of Safety.
+:::
+
+::: legal-clause
+4\. Mercantile marine.
+:::
+
+::: legal-clause
+5\. Admiralty jurisdiction, offences committed on high seas.
+:::
+
+::: legal-clause
+6\. Inland water transport and shipping, marine service and elimination of danger to shipping.
+:::
+
+::: legal-clause
+7\. Inland waterways.
+:::
+
+::: legal-clause
+8\. Administration of all inland ships.
+:::
+
+::: legal-clause
+9\. Engineer and ship surveyors and registrar of inland shipping.
+:::
+
+::: legal-clause
+10\. Welfare of merchant navy seafarers, employment of seamen.
+:::
+
+::: legal-clause
+11\. Education, training, standards and certification for Mercantile Marine and Inland Water Transport.
+:::
+
+::: legal-clause
+12\. Organisation and maintenance of mainland, islands and inter-island shipping services.
+:::
+
+::: legal-clause
+13\. Matters relating to marine pollution from ships and crafts.
+:::
+
+::: legal-clause
+14\. Registration and safety administration of fishing vessels.
+:::
+
+::: legal-clause
+15\. Hydrographic surveys in the inland waters of Bangladesh and preparation of charts for inland navigation.
+:::
+
+::: legal-clause
+16\. Marine search and rescue.
+:::
+
+::: legal-clause
+17\. Co-ordination and research relating to this Ministry.
+:::
+
+::: legal-clause
+18\. Legislation relating to shipping and navigation.
+:::
+
+::: legal-clause
+19\. Recruitment of seaman.
+:::
+
+::: legal-clause
+20\. Licensing of Agents for the recruitment of seaman.
+:::
+
+::: legal-clause
+21\. Secretariat administration including financial matters.
+:::
+
+::: legal-clause
+22\. Administration and control of subordinate offices and organizations under this Ministry.
+:::
+
+::: legal-clause
+23\. Liaison with International Organizations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+24\. All laws on subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+25\. Inquiries and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+26\. Fees in respect of any of the subjects allotted to this Ministry except fees taken in courts.
+:::

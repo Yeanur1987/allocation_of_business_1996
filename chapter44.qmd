@@ -1,0 +1,141 @@
+---
+title: "¹[44. MINISTRY OF SCIENCE & TECHNOLOGY"
+number-sections: false
+toc: true
+---
+
+<!-- Original page 92 -->
+
+::: legal-clause
+1\. Formulation and review of national policies on Science and Technology (S&T) in pursuance of national objectives and plans.
+:::
+
+::: legal-clause
+2\. Implementation of recommendations of the National Committees on Science and Technology.
+:::
+
+::: legal-clause
+3\. Matters relating to National bodies on S&T.
+:::
+
+::: legal-clause
+4\. S&T related research, development and similar areas and coordination among the users.
+:::
+
+::: legal-clause
+5\. Co-ordination of areas of S&T in which other Ministries/Divisions have interest and capabilities.
+:::
+
+::: legal-clause
+6\. Undertaking Promotional activities and financially sponsoring of S&T surveys, research, design and development where necessary in coordination with concerned persons, organisations, national and international agencies.
+:::
+
+::: legal-clause
+7\. Commercialisation of S & T services and formulation of guidelines for making it easily accessible to the people and observation of its implementation.
+:::
+
+::: legal-clause
+8\. Undertaking appropriate steps for integrating Bangladesh with the current S&T related development initiatives in the international arena.
+:::
+
+::: legal-clause
+9\. Secretariat administration including management of assets (financial, human resource, movable/immovable properties and Key Point Installation).
+:::
+
+::: legal-clause
+10\. Administration and control of subordinate offices and organisations.
+:::
+
+::: legal-clause
+11\. Liaison with International Organisations and matters relating to treaties and agreements with other countries and world bodies relating to subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+12\. All laws, rules, circulars on subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+13\. Inquiries and statistics on any of the subjects allotted to this Ministry.
+:::
+
+::: legal-clause
+14\. Undertaking all other measures needed for the promotion of S&T and making its services available at the door steps of the citizen.
+:::
+
+::: original-footnotes
+Note: <sup>1</sup>Amended vide S.R.O. NO. 364 and 365 –Law/2011, Dated 04 December 2011
+:::
+
+<!-- Original page 93 begins -->
+
+::: legal-clause
+<sup>1</sup>\[15. Matters relating to:
+:::
+
+::: sub-clause
+(i) Bangladesh Atomic Energy Commission (BAEC)
+:::
+
+::: sub-clause
+(ii) Bangladesh Council of Scientific and Industrial Research (BCSIR)
+:::
+
+::: sub-clause
+(iii) National Institute of Biotechnology (NIB)
+:::
+
+::: sub-clause
+(iv) Bangladesh National Scientific and Technical Documentation Centre (BANSDOC)
+:::
+
+::: sub-clause
+(v) Bangabandhu Sheikh Mujibur Rahman Novo Theatre (BSMRNT)
+:::
+
+::: sub-clause
+(vi) National Museum of Science and Technology (NMST)
+:::
+
+::: sub-clause
+(vii) Bangladesh Oceanographic Research Institute (BORI)
+:::
+
+::: sub-clause
+(viii) Bangladesh Atomic Energy Regulatory Authority (BAERA).\]
+:::
+
+::: legal-clause
+16\. Regulation and development of Nuclear Power including generation of electricity from any Nuclear Power Plant (up to the point of integration to the national grid).
+:::
+
+::: legal-clause
+17\. Regulation and development of Radio active source and nuclear fuel.
+:::
+
+::: legal-clause
+18\. Construction and installation of S & T infrastructure, supervision of all other areas excluding ICT.
+:::
+
+::: legal-clause
+19\. Observation of National Science week in collaboration with the research bodies/educational institutions.
+:::
+
+::: legal-clause
+20\. Matters concerning domestic/appropriate technology particularly the ventures including the commercialization of technology.
+:::
+
+::: legal-clause
+21\. All other measures needed for the promotion of S&T and their application to the development and security of the nation.\]
+:::
+
+::: original-footnotes
+<sup>1</sup> Amended vide S.R.O. No. 379-Law/2016, Dated: 28 December 2016
+:::
+
+<!-- Original printing and publication information -->
+
+::: publication-information
+B. G. Press -6405/2025-26 (Com-c-4), 100 Books, 2026.
+
+Department of Printing & Publication, Ministry of Public Administration
+:::
